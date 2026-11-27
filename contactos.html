@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contactos | Inês Varejão Contabilidade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-title">Inês Varejão</span>
+        <span class="logo-subtitle">Contabilidade &amp; Fiscalidade</span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu">☰</button>
+      <nav>
+        <ul id="navMenu">
+          <li><a href="index.html">Início</a></li>
+<li><a href="sobre.html">Sobre Mim</a></li>
+<li><a href="servicos.html">Serviços</a></li>
+<li><a href="planos.html">Planos</a></li>
+<li><a href="faq.html">Dúvidas Frequentes</a></li>
+<li><a href="contactos.html" class="btn btn-primary active">Falar Comigo</a></li>
+
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="page-header">
+  <div class="container">
+    <span class="badge">Contactos</span>
+    <h1>Vamos conversar sobre o teu negócio</h1>
+    <p class="lead">Preenche o formulário abaixo com alguns detalhes sobre a tua atividade e respondo em até 24 horas úteis.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container grid-2" style="align-items:start;">
+    <div class="card">
+      <h3>Envia o teu pedido</h3>
+      <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:20px;">Sem compromisso. Indica qual o serviço que procuras.</p>
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="nome">Nome Completo *</label>
+          <input type="text" id="nome" required placeholder="O teu nome" />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" required placeholder="nome@exemplo.pt" />
+        </div>
+        <div class="form-group">
+          <label for="situacao">Situação Atual *</label>
+          <select id="situacao" required>
+            <option value="">Seleciona uma opção...</option>
+            <option value="abrir">Quero abrir atividade / criar empresa</option>
+            <option value="independente">Já sou Trabalhador Independente</option>
+            <option value="empresa">Tenho Empresa (Contabilidade Organizada)</option>
+            <option value="consultoria">Quero apenas uma Sessão de Consultoria</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Como posso ajudar? *</label>
+          <textarea id="mensagem" rows="4" required placeholder="Conta-me brevemente qual é a tua atividade e o que procuras..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Enviar Pedido de Contacto</button>
+        <div id="formFeedback" style="display:none; margin-top:16px; padding:14px; border-radius:10px; background-color:#E6F2EC; color:#2C4237; font-weight:600; font-size:0.92rem;">
+          ✓ Mensagem enviada com sucesso! Entrarei em contacto contigo muito em breve.
+        </div>
+      </form>
+    </div>
+
+    <div>
+      <div class="card" style="margin-bottom:24px;">
+        <h3>Informações Diretas</h3>
+        <p style="color:var(--text-muted); margin-top:10px;"><strong>E-mail:</strong> geral@inesvarejaocontabilidade.pt</p>
+        <p style="color:var(--text-muted); margin-top:8px;"><strong>Modalidade:</strong> Atendimento 100% Online (Zoom / Google Meet)</p>
+        <p style="color:var(--text-muted); margin-top:8px;"><strong>Horário:</strong> Segunda a Sexta, das 09h00 às 18h00</p>
+      </div>
+
+      <div class="card" style="background-color: var(--bg-warm);">
+        <h3>Como funciona o primeiro contacto?</h3>
+        <ol style="padding-left:20px; color:var(--text-muted); margin-top:12px;">
+          <li style="margin-bottom:8px;">Analiso as informações que enviares no formulário.</li>
+          <li style="margin-bottom:8px;">Envio-te um link para agendar uma chamada rápida de 15 minutos (gratuita) ou apresento-te logo uma proposta ajustada.</li>
+          <li>Se avançarmos, tratamos de toda a integração de forma simples e organizada.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Inês Varejão Contabilidade</div>
+          <p style="font-size:0.92rem; opacity:0.85;">Contabilidade próxima, descomplicada e 100% digital para trabalhadores independentes, freelancers e pequenas empresas em Portugal.</p>
+        </div>
+        <div>
+          <div class="footer-title">Navegação</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre Mim</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="planos.html">Planos Indicativos</a></li>
+            <li><a href="faq.html">Dúvidas Frequentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Contactos</div>
+          <ul class="footer-links">
+            <li>geral@inesvarejaocontabilidade.pt</li>
+            <li>Atendimento Online — Todo o País</li>
+            <li>Segunda a Sexta: 09h00 – 18h00</li>
+            <li><a href="contactos.html" style="text-decoration:underline;">Agendar reunião de diagnóstico</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Inês Varejão Contabilidade. Todos os direitos reservados.</span>
+        <span>Contabilista Certificada inscrita na OCC</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
